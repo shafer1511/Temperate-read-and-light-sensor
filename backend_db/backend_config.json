@@ -1,0 +1,13 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "api_key": "iot-doan-2026-secret",
+  "db_path": "iot_doan2026.db",
+  "supabase": {
+    "enabled": false,
+    "url": "",
+    "anon_key": "",
+    "table": "sensor_readings",
+    "sync_interval_sec": 5
+  }
+}

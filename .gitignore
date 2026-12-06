@@ -1,0 +1,9 @@
+*.db
+*.db-wal
+*.db-shm
+*.exe
+*.o
+*.d
+*.log
+__pycache__/
+offline_queue.jsonl
